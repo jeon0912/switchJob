@@ -13,5 +13,6 @@
 | 9 | 조동사 | 음식/외식 | day09_modals_food-dining.md |
 | 10 | 비교급/최상급 | 쇼핑 | day10_comparatives-superlatives_shopping.md |
 | 11 | 시간/장소 전치사 | 직장/학교 | day11_prepositions_work-school.md |
+| 12 | 접속사 | 교통수단 | day12_conjunctions_transportation.md |
 
-**다음:** Day 12 — 12. 접속사 (and, but, because, so, when, if) + 교통수단
+**다음:** Day 13 — 13. 현재완료 (have/has + p.p.) + 롤플레이 (예약하기, 불만 제기하기, 정보 요청하기)
