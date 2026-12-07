@@ -14,7 +14,6 @@
 | 10 | 비교급/최상급 | 쇼핑 | day10_comparatives-superlatives_shopping.md |
 | 11 | 시간/장소 전치사 | 직장/학교 | day11_prepositions_work-school.md |
 | 12 | 접속사 | 교통수단 | day12_conjunctions_transportation.md |
-
 | 13 | 현재완료 | 롤플레이 (예약·불만·정보 요청) | day13_present-perfect_roleplay.md |
 
 **다음:** Day 14 — 14. to부정사와 동명사 + 2회전 시작: 자기소개 심화 (동네/이웃 묘사)
