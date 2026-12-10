@@ -16,5 +16,6 @@
 | 12 | 접속사 | 교통수단 | day12_conjunctions_transportation.md |
 | 13 | 현재완료 | 롤플레이 (예약·불만·정보 요청) | day13_present-perfect_roleplay.md |
 | 14 | to부정사/동명사 | 자기소개 심화 (동네/이웃) | day14_infinitive-gerund_self-intro-neighborhood.md |
+| 15 | 관계대명사 | 취미/여가 심화 | day15_relative-pronouns_hobbies-deep.md |
 
-**다음:** Day 15 — 15. 관계대명사 (who/which/that) + 2회전: 취미/여가 심화
+**다음:** Day 16 — 16. 수동태 (be + p.p.) + 2회전: 집/거주 형태 심화
